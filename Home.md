@@ -21,8 +21,3 @@ Hwp2Odt는  Hwp파일을 읽어서 OpenDocumentText 형태로 보여주는 Libre
 확장 바이너리를 공개하지만, 소스코드는 공개하지 않습니다. 
 
 사용중 오류,버그를 이곳 github에 올려주시면 개선하여 주기적으로 배포하겠습니다.
-
-***
-[Known Issue]
-- 묶음개체에 내 회전된 개체의 좌표값을 계산하지 못해 화면에서 엉뚱한 곳에 그림.\
-  (회전 개체의 translation matrix, scale matrix, rotation matrix 계산하지 못함)
